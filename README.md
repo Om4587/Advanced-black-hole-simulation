@@ -2,6 +2,10 @@
 
 An interactive black hole simulator that runs in the browser. Every pixel is a light ray traced live on the graphics card through the curved spacetime of a spinning (Kerr) black hole.
 
+![A Gargantua-style black hole in the simulator](Screenshots/bh-03-gargantua.jpg)
+
+**[See the project notes](NOTES.md)** for a tour with screenshots, workflow diagrams and accuracy checks.
+
 ## Run it
 
 Download `black-hole-simulator.html` and open it in a browser that supports WebGL2, such as Chrome or Edge. It is the whole app in one file, with nothing to install.
@@ -50,3 +54,5 @@ Open `tests.html` to run the physics tests. The app also has a "Check the physic
 | `lab.js` | Orbit lab |
 | `app.js` | Controls, presets and main loop |
 | `tests.html` | Physics tests |
+| [`NOTES.md`](NOTES.md) | Project notes with screenshots and diagrams |
+| [`Screenshots`](Screenshots) | Pictures from the simulator |
