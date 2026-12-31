@@ -124,13 +124,13 @@ Units are $G = c = M = 1$, and $a$ is the spin.
 | Disk | Page-Thorne flux for a thin disk, glowing as a blackbody |
 | Colour | Doppler and gravitational shifts applied to that glow |
 
-$$
-g_{\mu\nu} = \eta_{\mu\nu} + f\,k_\mu k_\nu
+```math
+g_{\mu\nu} = \eta_{\mu\nu} + f k_\mu k_\nu
 \qquad
 r_+ = 1 + \sqrt{1 - a^2}
 \qquad
-b_{\text{shadow}} = \sqrt{27} \approx 5.196 \;\; (a = 0)
-$$
+b_{\text{shadow}} = \sqrt{27} \approx 5.196 \quad (a = 0)
+```
 
 From left to right: the metric, the horizon's radius, and the shadow's radius without spin for a distant viewer.
 
